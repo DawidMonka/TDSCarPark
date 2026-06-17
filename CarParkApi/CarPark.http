@@ -1,0 +1,11 @@
+@CarPark_HostAddress = http://localhost:5224
+
+GET {{CarPark_HostAddress}}/parking/
+
+POST {{CarPark_HostAddress}}/parking/
+Accept: application/json
+
+POST {{CarPark_HostAddress}}/parking/exit
+Accept: application/json
+
+###
